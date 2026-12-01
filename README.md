@@ -1,4 +1,4 @@
-[![arckhe-fable5skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fable5skill/)
+[![arckhe-fable5skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fable5skill/guia/index.html)
 
 # fable5skill
 
