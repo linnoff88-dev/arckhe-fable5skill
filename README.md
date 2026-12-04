@@ -6,7 +6,7 @@
 
 Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-fable5skill/guia/**
 
-Skills para [Claude Code](https://claude.com/claude-code) que geram sites **scroll-film** — páginas onde a rolagem inteira funciona como um plano-sequência carckhetográfico contínuo, que se dissolve no conteúdo normal do site ao final.
+Skills para [Claude Code](https://claude.com/claude-code) que geram sites **scroll-film** — páginas onde a rolagem inteira funciona como um plano-sequência cinematográfico contínuo, que se dissolve no conteúdo normal do site ao final.
 
 ## scroll-film-studio
 
@@ -53,17 +53,17 @@ Todo build implementa um contrato de dev: `?jump=<scrollY>` pra pousar pré-rola
 
 ### Exemplo construído com esta skill — as 3 lanes lado a lado
 
-**Sinal** ([repo](https://github.com/linnoff88-dev/arckhe-sitefilm)) — o scroll-film do ARCKHÉ AI, mesma jornada (Ruído → Convergência → Núcleo → Rede → Portal) construída pelas três lanes, com menu de versões no topo:
+**Sinal** ([repo](https://github.com/linnoff88-dev/arckhe-fable5skill)) — o scroll-film do ARCKHÉ AI, mesma jornada (Ruído → Convergência → Núcleo → Rede → Portal) construída pelas três lanes, com menu de versões no topo:
 
 | Versão | Lane / Engine | Link |
 |---|---|---|
-| Filme I | Lane C — Agnes AI (US$0, keyframes interpolados) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/arckhe-sitefilm/) |
-| Filme II — Director's Cut | Lane C (mesma footage; filme dentro das letras, dots de capítulo, timeline de scrub) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/arckhe-sitefilm/index2.html) |
-| Filme III | **Lane B — Kie.ai Seedance Lite** (cadeia last-frame→start real, ~112 créditos) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/arckhe-sitefilm/index3.html) |
-| Code I | Lane A — GSAP+Lenis vertical (jank max 17ms) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/arckhe-sitefilm/lane-a.html) |
-| Code II | Lane A — corrida horizontal pinada, âmbar | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/arckhe-sitefilm/lane-a2.html) |
+| Filme I | Lane C — Agnes AI (US$0, keyframes interpolados) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/) |
+| Filme II — Director's Cut | Lane C (mesma footage; filme dentro das letras, dots de capítulo, timeline de scrub) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/index2.html) |
+| Filme III | **Lane B — Kie.ai Seedance Lite** (cadeia last-frame→start real, ~112 créditos) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/index3.html) |
+| Code I | Lane A — GSAP+Lenis vertical (jank max 17ms) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/lane-a.html) |
+| Code II | Lane A — corrida horizontal pinada, âmbar | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/lane-a2.html) |
 
-Os runners usados na Lane B do exemplo (`kie-chain.sh` pro Kie.ai e `fal-chain.sh` pro fal.ai — upload → createTask → poll → download → extração do último frame → gate SSIM) estão no [repo do exemplo](https://github.com/linnoff88-dev/arckhe-sitefilm) e seguem o contrato de `scripts/chain-step.sh`.
+Os runners usados na Lane B do exemplo (`kie-chain.sh` pro Kie.ai e `fal-chain.sh` pro fal.ai — upload → createTask → poll → download → extração do último frame → gate SSIM) estão no [repo do exemplo](https://github.com/linnoff88-dev/arckhe-fable5skill) e seguem o contrato de `scripts/chain-step.sh`.
 
 **Notas de campo do Kie.ai** (medidas na prática): modelo `bytedance/v1-lite-image-to-video` via `POST /api/v1/jobs/createTask` + poll em `GET /api/v1/jobs/recordInfo?taskId=`; **data URI não é aceito** — subir a imagem antes em `https://kieai.redpandaai.co/api/file-base64-upload` e passar a `downloadUrl`; saldo em `GET /api/v1/chat/credit`; ~22,5 créditos por clipe 720p/5s.
 
