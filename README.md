@@ -57,7 +57,7 @@ Todo build implementa um contrato de dev: `?jump=<scrollY>` pra pousar pré-rola
 
 | Versão | Lane / Engine | Link |
 |---|---|---|
-| Filme I | Lane C — Agnes AI (US$0, keyframes interpolados) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/) |
+| Filme I | Lane C — Agnes AI (US$0, keyframes interpolados) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/guia/) |
 | Filme II — Director's Cut | Lane C (mesma footage; filme dentro das letras, dots de capítulo, timeline de scrub) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/index2.html) |
 | Filme III | **Lane B — Kie.ai Seedance Lite** (cadeia last-frame→start real, ~112 créditos) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/index3.html) |
 | Code I | Lane A — GSAP+Lenis vertical (jank max 17ms) | [ver](https://linnoff88-dev.github.io/arckhe-fable5skill/lane-a.html) |
